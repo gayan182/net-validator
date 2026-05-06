@@ -1,0 +1,17 @@
+devices:
+  N1labrtr01:
+    bgp:
+      asn: 65001
+      router_id: 10.5.0.3
+      vrf: enx-infra
+      neighbors:
+        - ip: 10.10.10.2
+          state: Idle
+          send_community: both
+          remote_asn: 65002
+        - ip: 10.15.12.1
+          state: Established
+          send_community: None
+          remote_asn: 65001
+          update_source: loopback0
+          
