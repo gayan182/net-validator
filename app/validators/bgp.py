@@ -78,5 +78,7 @@ def validate_bgp(intended: dict, actual: dict) -> list:
 def main():
     pprint(validate_bgp(intended_data, actual_data))
 
+    pprint(intended_data)
+
 if __name__ == "__main__":
     main()  

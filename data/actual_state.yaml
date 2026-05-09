@@ -14,4 +14,19 @@ devices:
           send_community: None
           remote_asn: 65001
           update_source: loopback0
-          
+    ospf:
+      process_id: 280
+      router_id: 10.5.0.3
+      interfaces:
+        - name: GigabitEthernet0/1/0
+          area: 0.0.0.0
+          cost: 100
+          network_type: point-to-point
+          hello_interval: 10
+          dead_interval: 40
+      neighbors:
+        - neighbor_id: 10.5.0.8
+          interface: GigabitEthernet0/1/0
+          state: DOWN
+
+      
